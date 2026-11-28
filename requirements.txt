@@ -1,0 +1,6 @@
+streamlit==1.67.0
+pypdf==7.2.0
+faiss-cpu==1.16.0
+fastembed==0.9.1
+numpy==2.5.5
+requests==2.34.2
